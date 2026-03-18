@@ -1,0 +1,411 @@
+INFO:     Started server process [13144]
+INFO:     Waiting for application startup.
+2026-03-07 15:48:42,303 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 15:48:42,303 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 15:48:42,303 INFO sqlalchemy.engine.Engine SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite~_%' ESCAPE '~' ORDER BY name
+2026-03-07 15:48:42,303 INFO sqlalchemy.engine.Engine - SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite~_%' ESCAPE '~' ORDER BY name
+2026-03-07 15:48:42,303 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-03-07 15:48:42,303 INFO sqlalchemy.engine.Engine - [raw sql] ()
+2026-03-07 15:48:42,309 INFO sqlalchemy.engine.Engine SELECT version_num FROM alembic_version
+2026-03-07 15:48:42,309 INFO sqlalchemy.engine.Engine - SELECT version_num FROM alembic_version
+2026-03-07 15:48:42,309 INFO sqlalchemy.engine.Engine [generated in 0.00031s] ()
+2026-03-07 15:48:42,309 INFO sqlalchemy.engine.Engine - [generated in 0.00031s] ()
+2026-03-07 15:48:42,310 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 15:48:42,310 INFO sqlalchemy.engine.Engine - ROLLBACK
+2026-03-07 15:48:42,311 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 15:48:42,311 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 15:48:42,423 INFO sqlalchemy.engine.Engine SELECT users.email 
+FROM users 
+WHERE users.role = ?
+2026-03-07 15:48:42,423 INFO sqlalchemy.engine.Engine - SELECT users.email 
+FROM users 
+WHERE users.role = ?
+2026-03-07 15:48:42,423 INFO sqlalchemy.engine.Engine [generated in 0.00069s] ('admin',)
+2026-03-07 15:48:42,423 INFO sqlalchemy.engine.Engine - [generated in 0.00069s] ('admin',)
+2026-03-07 15:48:42,427 INFO sqlalchemy.engine.Engine COMMIT
+2026-03-07 15:48:42,427 INFO sqlalchemy.engine.Engine - COMMIT
+2026-03-07 15:48:42,429 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 15:48:42,429 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 15:48:42,432 INFO sqlalchemy.engine.Engine SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,432 INFO sqlalchemy.engine.Engine - SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,432 INFO sqlalchemy.engine.Engine [generated in 0.00020s] ('default',)
+2026-03-07 15:48:42,432 INFO sqlalchemy.engine.Engine - [generated in 0.00020s] ('default',)
+2026-03-07 15:48:42,440 INFO sqlalchemy.engine.Engine SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,440 INFO sqlalchemy.engine.Engine - SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,440 INFO sqlalchemy.engine.Engine [cached since 0.008178s ago] ('douyin',)
+2026-03-07 15:48:42,440 INFO sqlalchemy.engine.Engine - [cached since 0.008178s ago] ('douyin',)
+2026-03-07 15:48:42,443 INFO sqlalchemy.engine.Engine SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,443 INFO sqlalchemy.engine.Engine - SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,443 INFO sqlalchemy.engine.Engine [cached since 0.01057s ago] ('xiaohongshu',)
+2026-03-07 15:48:42,443 INFO sqlalchemy.engine.Engine - [cached since 0.01057s ago] ('xiaohongshu',)
+2026-03-07 15:48:42,446 INFO sqlalchemy.engine.Engine SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,446 INFO sqlalchemy.engine.Engine - SELECT platform_metric_configs.id, platform_metric_configs.platform, platform_metric_configs.platform_coef, platform_metric_configs.like_weight, platform_metric_configs.favorite_weight, platform_metric_configs.share_weight, platform_metric_configs.view_weight, platform_metric_configs.created_at, platform_metric_configs.updated_at 
+FROM platform_metric_configs 
+WHERE platform_metric_configs.platform = ?
+2026-03-07 15:48:42,446 INFO sqlalchemy.engine.Engine [cached since 0.01378s ago] ('weibo',)
+2026-03-07 15:48:42,446 INFO sqlalchemy.engine.Engine - [cached since 0.01378s ago] ('weibo',)
+2026-03-07 15:48:42,446 INFO sqlalchemy.engine.Engine COMMIT
+2026-03-07 15:48:42,446 INFO sqlalchemy.engine.Engine - COMMIT
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8100 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63117 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63137 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63153 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63217 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63245 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63335 - "GET /health HTTP/1.1" 200 OK
+2026-03-07 15:49:54,136 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 15:49:54,136 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 15:49:54,139 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.username = ?
+2026-03-07 15:49:54,139 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.username = ?
+2026-03-07 15:49:54,139 INFO sqlalchemy.engine.Engine [generated in 0.00020s] ('benbenbuben',)
+2026-03-07 15:49:54,139 INFO sqlalchemy.engine.Engine - [generated in 0.00020s] ('benbenbuben',)
+INFO:     127.0.0.1:63358 - "GET /auth/sso?token=eyJ1IjoiYmVuYmVuYnViZW4iLCJyIjoiYWRtaW4iLCJlIjoxNzcyODY5ODI0LCJuIjoiNDhmOWQyNjcyNGVhNjk4ZSJ9LjBhNDk3NzA1ZWMwYWE5MzBiY2E2ZDM1MzQ5NzQ3M2MxMWIwYjZiNDVkMmIzN2QxZDhkM2Y1Y2JiOTRjMDNiZDU%3D HTTP/1.1" 302 Found
+2026-03-07 15:49:54,141 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 15:49:54,141 INFO sqlalchemy.engine.Engine - ROLLBACK
+2026-03-07 15:49:54,165 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 15:49:54,165 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 15:49:54,168 INFO sqlalchemy.engine.Engine SELECT users.email AS users_email, users.phone AS users_phone, users.username AS users_username, users.display_name AS users_display_name, users.real_name AS users_real_name, users.id_no AS users_id_no, users.city AS users_city, users.category AS users_category, users.tags AS users_tags, users.follower_total AS users_follower_total, users.avg_views AS users_avg_views, users.id AS users_id, users.hashed_password AS users_hashed_password, users.is_active AS users_is_active, users.review_status AS users_review_status, users.review_reason AS users_review_reason, users.reviewed_at AS users_reviewed_at, users.role AS users_role, users.weight AS users_weight, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 15:49:54,168 INFO sqlalchemy.engine.Engine - SELECT users.email AS users_email, users.phone AS users_phone, users.username AS users_username, users.display_name AS users_display_name, users.real_name AS users_real_name, users.id_no AS users_id_no, users.city AS users_city, users.category AS users_category, users.tags AS users_tags, users.follower_total AS users_follower_total, users.avg_views AS users_avg_views, users.id AS users_id, users.hashed_password AS users_hashed_password, users.is_active AS users_is_active, users.review_status AS users_review_status, users.review_reason AS users_review_reason, users.reviewed_at AS users_reviewed_at, users.role AS users_role, users.weight AS users_weight, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 15:49:54,168 INFO sqlalchemy.engine.Engine [generated in 0.00014s] (1,)
+2026-03-07 15:49:54,168 INFO sqlalchemy.engine.Engine - [generated in 0.00014s] (1,)
+INFO:     127.0.0.1:63358 - "GET /admin/dashboard HTTP/1.1" 200 OK
+2026-03-07 15:49:54,172 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 15:49:54,172 INFO sqlalchemy.engine.Engine - ROLLBACK
+2026-03-07 15:49:54,253 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 15:49:54,253 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 15:49:54,254 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 15:49:54,254 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 15:49:54,254 INFO sqlalchemy.engine.Engine [generated in 0.00019s] (1,)
+2026-03-07 15:49:54,254 INFO sqlalchemy.engine.Engine - [generated in 0.00019s] (1,)
+2026-03-07 15:49:54,259 INFO sqlalchemy.engine.Engine SELECT douyin_accounts.account_name AS douyin_accounts_account_name, douyin_accounts.account_id AS douyin_accounts_account_id, douyin_accounts.profile_url AS douyin_accounts_profile_url, douyin_accounts.follower_count AS douyin_accounts_follower_count, douyin_accounts.id AS douyin_accounts_id, douyin_accounts.user_id AS douyin_accounts_user_id, douyin_accounts.sec_uid AS douyin_accounts_sec_uid 
+FROM douyin_accounts 
+WHERE ? = douyin_accounts.user_id
+2026-03-07 15:49:54,259 INFO sqlalchemy.engine.Engine - SELECT douyin_accounts.account_name AS douyin_accounts_account_name, douyin_accounts.account_id AS douyin_accounts_account_id, douyin_accounts.profile_url AS douyin_accounts_profile_url, douyin_accounts.follower_count AS douyin_accounts_follower_count, douyin_accounts.id AS douyin_accounts_id, douyin_accounts.user_id AS douyin_accounts_user_id, douyin_accounts.sec_uid AS douyin_accounts_sec_uid 
+FROM douyin_accounts 
+WHERE ? = douyin_accounts.user_id
+2026-03-07 15:49:54,259 INFO sqlalchemy.engine.Engine [generated in 0.00033s] (1,)
+2026-03-07 15:49:54,259 INFO sqlalchemy.engine.Engine - [generated in 0.00033s] (1,)
+2026-03-07 15:49:54,262 INFO sqlalchemy.engine.Engine SELECT xiaohongshu_accounts.account_name AS xiaohongshu_accounts_account_name, xiaohongshu_accounts.account_id AS xiaohongshu_accounts_account_id, xiaohongshu_accounts.profile_url AS xiaohongshu_accounts_profile_url, xiaohongshu_accounts.follower_count AS xiaohongshu_accounts_follower_count, xiaohongshu_accounts.id AS xiaohongshu_accounts_id, xiaohongshu_accounts.user_id AS xiaohongshu_accounts_user_id, xiaohongshu_accounts.xhs_user_id AS xiaohongshu_accounts_xhs_user_id 
+FROM xiaohongshu_accounts 
+WHERE ? = xiaohongshu_accounts.user_id
+2026-03-07 15:49:54,262 INFO sqlalchemy.engine.Engine - SELECT xiaohongshu_accounts.account_name AS xiaohongshu_accounts_account_name, xiaohongshu_accounts.account_id AS xiaohongshu_accounts_account_id, xiaohongshu_accounts.profile_url AS xiaohongshu_accounts_profile_url, xiaohongshu_accounts.follower_count AS xiaohongshu_accounts_follower_count, xiaohongshu_accounts.id AS xiaohongshu_accounts_id, xiaohongshu_accounts.user_id AS xiaohongshu_accounts_user_id, xiaohongshu_accounts.xhs_user_id AS xiaohongshu_accounts_xhs_user_id 
+FROM xiaohongshu_accounts 
+WHERE ? = xiaohongshu_accounts.user_id
+2026-03-07 15:49:54,262 INFO sqlalchemy.engine.Engine [generated in 0.00031s] (1,)
+2026-03-07 15:49:54,262 INFO sqlalchemy.engine.Engine - [generated in 0.00031s] (1,)
+2026-03-07 15:49:54,264 INFO sqlalchemy.engine.Engine SELECT weibo_accounts.account_name AS weibo_accounts_account_name, weibo_accounts.account_id AS weibo_accounts_account_id, weibo_accounts.profile_url AS weibo_accounts_profile_url, weibo_accounts.follower_count AS weibo_accounts_follower_count, weibo_accounts.id AS weibo_accounts_id, weibo_accounts.user_id AS weibo_accounts_user_id, weibo_accounts.weibo_uid AS weibo_accounts_weibo_uid 
+FROM weibo_accounts 
+WHERE ? = weibo_accounts.user_id
+2026-03-07 15:49:54,264 INFO sqlalchemy.engine.Engine - SELECT weibo_accounts.account_name AS weibo_accounts_account_name, weibo_accounts.account_id AS weibo_accounts_account_id, weibo_accounts.profile_url AS weibo_accounts_profile_url, weibo_accounts.follower_count AS weibo_accounts_follower_count, weibo_accounts.id AS weibo_accounts_id, weibo_accounts.user_id AS weibo_accounts_user_id, weibo_accounts.weibo_uid AS weibo_accounts_weibo_uid 
+FROM weibo_accounts 
+WHERE ? = weibo_accounts.user_id
+2026-03-07 15:49:54,265 INFO sqlalchemy.engine.Engine [generated in 0.00030s] (1,)
+2026-03-07 15:49:54,265 INFO sqlalchemy.engine.Engine - [generated in 0.00030s] (1,)
+2026-03-07 15:49:54,269 INFO sqlalchemy.engine.Engine SELECT payout_infos.id AS payout_infos_id, payout_infos.user_id AS payout_infos_user_id, payout_infos.payout_method AS payout_infos_payout_method, payout_infos.account_name AS payout_infos_account_name, payout_infos.account_no AS payout_infos_account_no, payout_infos.account_qr_url AS payout_infos_account_qr_url, payout_infos.bank_description AS payout_infos_bank_description, payout_infos.wechat_id AS payout_infos_wechat_id, payout_infos.wechat_phone AS payout_infos_wechat_phone, payout_infos.wechat_qr_url AS payout_infos_wechat_qr_url, payout_infos.alipay_phone AS payout_infos_alipay_phone, payout_infos.alipay_account_name AS payout_infos_alipay_account_name, payout_infos.alipay_qr_url AS payout_infos_alipay_qr_url, payout_infos.note AS payout_infos_note, payout_infos.created_at AS payout_infos_created_at, payout_infos.updated_at AS payout_infos_updated_at 
+FROM payout_infos 
+WHERE ? = payout_infos.user_id
+2026-03-07 15:49:54,269 INFO sqlalchemy.engine.Engine - SELECT payout_infos.id AS payout_infos_id, payout_infos.user_id AS payout_infos_user_id, payout_infos.payout_method AS payout_infos_payout_method, payout_infos.account_name AS payout_infos_account_name, payout_infos.account_no AS payout_infos_account_no, payout_infos.account_qr_url AS payout_infos_account_qr_url, payout_infos.bank_description AS payout_infos_bank_description, payout_infos.wechat_id AS payout_infos_wechat_id, payout_infos.wechat_phone AS payout_infos_wechat_phone, payout_infos.wechat_qr_url AS payout_infos_wechat_qr_url, payout_infos.alipay_phone AS payout_infos_alipay_phone, payout_infos.alipay_account_name AS payout_infos_alipay_account_name, payout_infos.alipay_qr_url AS payout_infos_alipay_qr_url, payout_infos.note AS payout_infos_note, payout_infos.created_at AS payout_infos_created_at, payout_infos.updated_at AS payout_infos_updated_at 
+FROM payout_infos 
+WHERE ? = payout_infos.user_id
+2026-03-07 15:49:54,269 INFO sqlalchemy.engine.Engine [generated in 0.00051s] (1,)
+2026-03-07 15:49:54,269 INFO sqlalchemy.engine.Engine - [generated in 0.00051s] (1,)
+INFO:     127.0.0.1:63358 - "GET /api/v1/users/me HTTP/1.1" 200 OK
+2026-03-07 15:49:54,274 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 15:49:54,274 INFO sqlalchemy.engine.Engine - ROLLBACK
+2026-03-07 15:49:54,331 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 15:49:54,331 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 15:49:54,331 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 15:49:54,331 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 15:49:54,331 INFO sqlalchemy.engine.Engine [cached since 0.07696s ago] (1,)
+2026-03-07 15:49:54,331 INFO sqlalchemy.engine.Engine - [cached since 0.07696s ago] (1,)
+2026-03-07 15:49:54,334 INFO sqlalchemy.engine.Engine SELECT tasks.id, tasks.title, tasks.description, tasks.platform, tasks.base_reward, tasks.accept_limit, tasks.instructions, tasks.attachments, tasks.status, tasks.created_at, tasks.updated_at 
+FROM tasks
+2026-03-07 15:49:54,334 INFO sqlalchemy.engine.Engine - SELECT tasks.id, tasks.title, tasks.description, tasks.platform, tasks.base_reward, tasks.accept_limit, tasks.instructions, tasks.attachments, tasks.status, tasks.created_at, tasks.updated_at 
+FROM tasks
+2026-03-07 15:49:54,335 INFO sqlalchemy.engine.Engine [generated in 0.00046s] ()
+2026-03-07 15:49:54,335 INFO sqlalchemy.engine.Engine - [generated in 0.00046s] ()
+2026-03-07 15:49:54,339 INFO sqlalchemy.engine.Engine SELECT assignments.id, assignments.task_id, assignments.user_id, assignments.status, assignments.post_link, assignments.reject_reason, assignments.metric_sync_status, assignments.last_sync_error, assignments.revenue, assignments.created_at, assignments.updated_at, assignments.last_synced_at 
+FROM assignments ORDER BY assignments.created_at DESC
+2026-03-07 15:49:54,339 INFO sqlalchemy.engine.Engine - SELECT assignments.id, assignments.task_id, assignments.user_id, assignments.status, assignments.post_link, assignments.reject_reason, assignments.metric_sync_status, assignments.last_sync_error, assignments.revenue, assignments.created_at, assignments.updated_at, assignments.last_synced_at 
+FROM assignments ORDER BY assignments.created_at DESC
+2026-03-07 15:49:54,339 INFO sqlalchemy.engine.Engine [generated in 0.00032s] ()
+2026-03-07 15:49:54,339 INFO sqlalchemy.engine.Engine - [generated in 0.00032s] ()
+2026-03-07 15:49:54,342 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.role = ?
+2026-03-07 15:49:54,342 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.role = ?
+2026-03-07 15:49:54,342 INFO sqlalchemy.engine.Engine [generated in 0.00024s] ('blogger',)
+2026-03-07 15:49:54,342 INFO sqlalchemy.engine.Engine - [generated in 0.00024s] ('blogger',)
+2026-03-07 15:49:54,344 INFO sqlalchemy.engine.Engine SELECT manual_metric_submissions.id, manual_metric_submissions.assignment_id, manual_metric_submissions.likes, manual_metric_submissions.favorites, manual_metric_submissions.shares, manual_metric_submissions.views, manual_metric_submissions.note, manual_metric_submissions.review_status, manual_metric_submissions.review_reason, manual_metric_submissions.submitted_at, manual_metric_submissions.reviewed_at 
+FROM manual_metric_submissions 
+WHERE manual_metric_submissions.review_status = ?
+2026-03-07 15:49:54,344 INFO sqlalchemy.engine.Engine - SELECT manual_metric_submissions.id, manual_metric_submissions.assignment_id, manual_metric_submissions.likes, manual_metric_submissions.favorites, manual_metric_submissions.shares, manual_metric_submissions.views, manual_metric_submissions.note, manual_metric_submissions.review_status, manual_metric_submissions.review_reason, manual_metric_submissions.submitted_at, manual_metric_submissions.reviewed_at 
+FROM manual_metric_submissions 
+WHERE manual_metric_submissions.review_status = ?
+2026-03-07 15:49:54,345 INFO sqlalchemy.engine.Engine [generated in 0.00032s] ('pending',)
+2026-03-07 15:49:54,345 INFO sqlalchemy.engine.Engine - [generated in 0.00032s] ('pending',)
+INFO:     127.0.0.1:63358 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+2026-03-07 15:49:54,348 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 15:49:54,348 INFO sqlalchemy.engine.Engine - ROLLBACK
+INFO:     127.0.0.1:63358 - "GET /logout HTTP/1.1" 302 Found
+INFO:     127.0.0.1:63358 - "GET /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63358 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63358 - "GET /api/v1/public/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63361 - "GET /static/images/hero-creator-studio.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63359 - "GET /static/images/hero-performance-desk.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63360 - "GET /static/images/hero-campaign-room.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63463 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63555 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63555 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63558 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63557 - "GET /static/images/hero-creator-studio.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63555 - "GET /static/images/hero-campaign-room.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63558 - "GET /static/images/hero-performance-desk.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63557 - "GET /api/v1/public/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63555 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63621 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63696 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63696 - "GET /api/v1/public/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63788 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63942 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64069 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64258 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64405 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64492 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64505 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64525 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64593 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64619 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64651 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64807 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64892 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64937 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65049 - "GET /health HTTP/1.1" 200 OK
+2026-03-07 16:00:13,669 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 16:00:13,669 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 16:00:13,671 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.username = ?
+2026-03-07 16:00:13,671 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.username = ?
+2026-03-07 16:00:13,671 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] ('benbenbuben',)
+2026-03-07 16:00:13,671 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] ('benbenbuben',)
+INFO:     127.0.0.1:65115 - "GET /auth/sso?token=eyJ1IjoiYmVuYmVuYnViZW4iLCJyIjoiYWRtaW4iLCJlIjoxNzcyODcwNDQzLCJuIjoiZjMyMjNlODFmMjE2OTgzYyJ9LmZmN2M1NjhmNTY2YjY4MDIzMTVlMjljYmNlMzliNjkxODk4MzBhODAzN2ZkNDY4Yjc0M2EyNWUxYzQzNDIzNTE%3D HTTP/1.1" 302 Found
+2026-03-07 16:00:13,677 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 16:00:13,677 INFO sqlalchemy.engine.Engine - ROLLBACK
+2026-03-07 16:00:13,693 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 16:00:13,693 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 16:00:13,693 INFO sqlalchemy.engine.Engine SELECT users.email AS users_email, users.phone AS users_phone, users.username AS users_username, users.display_name AS users_display_name, users.real_name AS users_real_name, users.id_no AS users_id_no, users.city AS users_city, users.category AS users_category, users.tags AS users_tags, users.follower_total AS users_follower_total, users.avg_views AS users_avg_views, users.id AS users_id, users.hashed_password AS users_hashed_password, users.is_active AS users_is_active, users.review_status AS users_review_status, users.review_reason AS users_review_reason, users.reviewed_at AS users_reviewed_at, users.role AS users_role, users.weight AS users_weight, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 16:00:13,693 INFO sqlalchemy.engine.Engine - SELECT users.email AS users_email, users.phone AS users_phone, users.username AS users_username, users.display_name AS users_display_name, users.real_name AS users_real_name, users.id_no AS users_id_no, users.city AS users_city, users.category AS users_category, users.tags AS users_tags, users.follower_total AS users_follower_total, users.avg_views AS users_avg_views, users.id AS users_id, users.hashed_password AS users_hashed_password, users.is_active AS users_is_active, users.review_status AS users_review_status, users.review_reason AS users_review_reason, users.reviewed_at AS users_reviewed_at, users.role AS users_role, users.weight AS users_weight, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 16:00:13,693 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,693 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] (1,)
+INFO:     127.0.0.1:65115 - "GET /admin/dashboard HTTP/1.1" 200 OK
+2026-03-07 16:00:13,694 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 16:00:13,694 INFO sqlalchemy.engine.Engine - ROLLBACK
+INFO:     127.0.0.1:65115 - "GET /static/css/admin-dashboard.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65116 - "GET /static/js/client.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65118 - "GET /static/js/admin-dashboard.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65117 - "GET /static/js/admin-layout.js HTTP/1.1" 200 OK
+2026-03-07 16:00:13,777 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 16:00:13,777 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 16:00:13,777 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 16:00:13,777 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 16:00:13,777 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,777 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,779 INFO sqlalchemy.engine.Engine SELECT douyin_accounts.account_name AS douyin_accounts_account_name, douyin_accounts.account_id AS douyin_accounts_account_id, douyin_accounts.profile_url AS douyin_accounts_profile_url, douyin_accounts.follower_count AS douyin_accounts_follower_count, douyin_accounts.id AS douyin_accounts_id, douyin_accounts.user_id AS douyin_accounts_user_id, douyin_accounts.sec_uid AS douyin_accounts_sec_uid 
+FROM douyin_accounts 
+WHERE ? = douyin_accounts.user_id
+2026-03-07 16:00:13,779 INFO sqlalchemy.engine.Engine - SELECT douyin_accounts.account_name AS douyin_accounts_account_name, douyin_accounts.account_id AS douyin_accounts_account_id, douyin_accounts.profile_url AS douyin_accounts_profile_url, douyin_accounts.follower_count AS douyin_accounts_follower_count, douyin_accounts.id AS douyin_accounts_id, douyin_accounts.user_id AS douyin_accounts_user_id, douyin_accounts.sec_uid AS douyin_accounts_sec_uid 
+FROM douyin_accounts 
+WHERE ? = douyin_accounts.user_id
+2026-03-07 16:00:13,780 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,780 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,785 INFO sqlalchemy.engine.Engine SELECT xiaohongshu_accounts.account_name AS xiaohongshu_accounts_account_name, xiaohongshu_accounts.account_id AS xiaohongshu_accounts_account_id, xiaohongshu_accounts.profile_url AS xiaohongshu_accounts_profile_url, xiaohongshu_accounts.follower_count AS xiaohongshu_accounts_follower_count, xiaohongshu_accounts.id AS xiaohongshu_accounts_id, xiaohongshu_accounts.user_id AS xiaohongshu_accounts_user_id, xiaohongshu_accounts.xhs_user_id AS xiaohongshu_accounts_xhs_user_id 
+FROM xiaohongshu_accounts 
+WHERE ? = xiaohongshu_accounts.user_id
+2026-03-07 16:00:13,785 INFO sqlalchemy.engine.Engine - SELECT xiaohongshu_accounts.account_name AS xiaohongshu_accounts_account_name, xiaohongshu_accounts.account_id AS xiaohongshu_accounts_account_id, xiaohongshu_accounts.profile_url AS xiaohongshu_accounts_profile_url, xiaohongshu_accounts.follower_count AS xiaohongshu_accounts_follower_count, xiaohongshu_accounts.id AS xiaohongshu_accounts_id, xiaohongshu_accounts.user_id AS xiaohongshu_accounts_user_id, xiaohongshu_accounts.xhs_user_id AS xiaohongshu_accounts_xhs_user_id 
+FROM xiaohongshu_accounts 
+WHERE ? = xiaohongshu_accounts.user_id
+2026-03-07 16:00:13,785 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,785 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,787 INFO sqlalchemy.engine.Engine SELECT weibo_accounts.account_name AS weibo_accounts_account_name, weibo_accounts.account_id AS weibo_accounts_account_id, weibo_accounts.profile_url AS weibo_accounts_profile_url, weibo_accounts.follower_count AS weibo_accounts_follower_count, weibo_accounts.id AS weibo_accounts_id, weibo_accounts.user_id AS weibo_accounts_user_id, weibo_accounts.weibo_uid AS weibo_accounts_weibo_uid 
+FROM weibo_accounts 
+WHERE ? = weibo_accounts.user_id
+2026-03-07 16:00:13,787 INFO sqlalchemy.engine.Engine - SELECT weibo_accounts.account_name AS weibo_accounts_account_name, weibo_accounts.account_id AS weibo_accounts_account_id, weibo_accounts.profile_url AS weibo_accounts_profile_url, weibo_accounts.follower_count AS weibo_accounts_follower_count, weibo_accounts.id AS weibo_accounts_id, weibo_accounts.user_id AS weibo_accounts_user_id, weibo_accounts.weibo_uid AS weibo_accounts_weibo_uid 
+FROM weibo_accounts 
+WHERE ? = weibo_accounts.user_id
+2026-03-07 16:00:13,787 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,787 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,788 INFO sqlalchemy.engine.Engine SELECT payout_infos.id AS payout_infos_id, payout_infos.user_id AS payout_infos_user_id, payout_infos.payout_method AS payout_infos_payout_method, payout_infos.account_name AS payout_infos_account_name, payout_infos.account_no AS payout_infos_account_no, payout_infos.account_qr_url AS payout_infos_account_qr_url, payout_infos.bank_description AS payout_infos_bank_description, payout_infos.wechat_id AS payout_infos_wechat_id, payout_infos.wechat_phone AS payout_infos_wechat_phone, payout_infos.wechat_qr_url AS payout_infos_wechat_qr_url, payout_infos.alipay_phone AS payout_infos_alipay_phone, payout_infos.alipay_account_name AS payout_infos_alipay_account_name, payout_infos.alipay_qr_url AS payout_infos_alipay_qr_url, payout_infos.note AS payout_infos_note, payout_infos.created_at AS payout_infos_created_at, payout_infos.updated_at AS payout_infos_updated_at 
+FROM payout_infos 
+WHERE ? = payout_infos.user_id
+2026-03-07 16:00:13,788 INFO sqlalchemy.engine.Engine - SELECT payout_infos.id AS payout_infos_id, payout_infos.user_id AS payout_infos_user_id, payout_infos.payout_method AS payout_infos_payout_method, payout_infos.account_name AS payout_infos_account_name, payout_infos.account_no AS payout_infos_account_no, payout_infos.account_qr_url AS payout_infos_account_qr_url, payout_infos.bank_description AS payout_infos_bank_description, payout_infos.wechat_id AS payout_infos_wechat_id, payout_infos.wechat_phone AS payout_infos_wechat_phone, payout_infos.wechat_qr_url AS payout_infos_wechat_qr_url, payout_infos.alipay_phone AS payout_infos_alipay_phone, payout_infos.alipay_account_name AS payout_infos_alipay_account_name, payout_infos.alipay_qr_url AS payout_infos_alipay_qr_url, payout_infos.note AS payout_infos_note, payout_infos.created_at AS payout_infos_created_at, payout_infos.updated_at AS payout_infos_updated_at 
+FROM payout_infos 
+WHERE ? = payout_infos.user_id
+2026-03-07 16:00:13,788 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,788 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] (1,)
+INFO:     127.0.0.1:65115 - "GET /api/v1/users/me HTTP/1.1" 200 OK
+2026-03-07 16:00:13,796 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 16:00:13,796 INFO sqlalchemy.engine.Engine - ROLLBACK
+2026-03-07 16:00:13,808 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-03-07 16:00:13,808 INFO sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-03-07 16:00:13,808 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 16:00:13,808 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = ?
+2026-03-07 16:00:13,808 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,808 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] (1,)
+2026-03-07 16:00:13,809 INFO sqlalchemy.engine.Engine SELECT tasks.id, tasks.title, tasks.description, tasks.platform, tasks.base_reward, tasks.accept_limit, tasks.instructions, tasks.attachments, tasks.status, tasks.created_at, tasks.updated_at 
+FROM tasks
+2026-03-07 16:00:13,809 INFO sqlalchemy.engine.Engine - SELECT tasks.id, tasks.title, tasks.description, tasks.platform, tasks.base_reward, tasks.accept_limit, tasks.instructions, tasks.attachments, tasks.status, tasks.created_at, tasks.updated_at 
+FROM tasks
+2026-03-07 16:00:13,809 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] ()
+2026-03-07 16:00:13,809 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] ()
+2026-03-07 16:00:13,810 INFO sqlalchemy.engine.Engine SELECT assignments.id, assignments.task_id, assignments.user_id, assignments.status, assignments.post_link, assignments.reject_reason, assignments.metric_sync_status, assignments.last_sync_error, assignments.revenue, assignments.created_at, assignments.updated_at, assignments.last_synced_at 
+FROM assignments ORDER BY assignments.created_at DESC
+2026-03-07 16:00:13,810 INFO sqlalchemy.engine.Engine - SELECT assignments.id, assignments.task_id, assignments.user_id, assignments.status, assignments.post_link, assignments.reject_reason, assignments.metric_sync_status, assignments.last_sync_error, assignments.revenue, assignments.created_at, assignments.updated_at, assignments.last_synced_at 
+FROM assignments ORDER BY assignments.created_at DESC
+2026-03-07 16:00:13,810 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] ()
+2026-03-07 16:00:13,810 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] ()
+2026-03-07 16:00:13,812 INFO sqlalchemy.engine.Engine SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.role = ?
+2026-03-07 16:00:13,812 INFO sqlalchemy.engine.Engine - SELECT users.email, users.phone, users.username, users.display_name, users.real_name, users.id_no, users.city, users.category, users.tags, users.follower_total, users.avg_views, users.id, users.hashed_password, users.is_active, users.review_status, users.review_reason, users.reviewed_at, users.role, users.weight, users.created_at, users.updated_at 
+FROM users 
+WHERE users.role = ?
+2026-03-07 16:00:13,812 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] ('blogger',)
+2026-03-07 16:00:13,812 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] ('blogger',)
+2026-03-07 16:00:13,813 INFO sqlalchemy.engine.Engine SELECT manual_metric_submissions.id, manual_metric_submissions.assignment_id, manual_metric_submissions.likes, manual_metric_submissions.favorites, manual_metric_submissions.shares, manual_metric_submissions.views, manual_metric_submissions.note, manual_metric_submissions.review_status, manual_metric_submissions.review_reason, manual_metric_submissions.submitted_at, manual_metric_submissions.reviewed_at 
+FROM manual_metric_submissions 
+WHERE manual_metric_submissions.review_status = ?
+2026-03-07 16:00:13,813 INFO sqlalchemy.engine.Engine - SELECT manual_metric_submissions.id, manual_metric_submissions.assignment_id, manual_metric_submissions.likes, manual_metric_submissions.favorites, manual_metric_submissions.shares, manual_metric_submissions.views, manual_metric_submissions.note, manual_metric_submissions.review_status, manual_metric_submissions.review_reason, manual_metric_submissions.submitted_at, manual_metric_submissions.reviewed_at 
+FROM manual_metric_submissions 
+WHERE manual_metric_submissions.review_status = ?
+2026-03-07 16:00:13,813 INFO sqlalchemy.engine.Engine [cached since 619.5s ago] ('pending',)
+2026-03-07 16:00:13,813 INFO sqlalchemy.engine.Engine - [cached since 619.5s ago] ('pending',)
+INFO:     127.0.0.1:65116 - "GET /api/v1/admin/dashboard HTTP/1.1" 200 OK
+2026-03-07 16:00:13,816 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-03-07 16:00:13,816 INFO sqlalchemy.engine.Engine - ROLLBACK
+INFO:     127.0.0.1:65117 - "GET /logout HTTP/1.1" 302 Found
+INFO:     127.0.0.1:65115 - "GET /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65116 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65117 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65115 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65116 - "GET /static/images/hero-creator-studio.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65117 - "GET /static/images/hero-performance-desk.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65118 - "GET /static/images/hero-campaign-room.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65115 - "GET /api/v1/public/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65119 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65119 - "GET /apple-touch-icon.png HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65196 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65335 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65446 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49175 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49323 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49428 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49428 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49428 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49428 - "GET /static/images/hero-creator-studio.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49429 - "GET /static/images/hero-campaign-room.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49430 - "GET /static/images/hero-performance-desk.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49428 - "GET /api/v1/public/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49431 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49431 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49433 - "GET /static/images/hero-creator-studio.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49434 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49431 - "GET /static/images/hero-campaign-room.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49434 - "GET /static/images/hero-performance-desk.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49433 - "GET /api/v1/public/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49431 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49453 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "GET /static/css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49515 - "GET /static/images/hero-creator-studio.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49516 - "GET /static/js/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "GET /static/images/hero-campaign-room.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49516 - "GET /static/images/hero-performance-desk.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49515 - "GET /api/v1/public/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49578 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49698 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49787 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49905 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50011 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50110 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50205 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50276 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50391 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50485 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50568 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50650 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50721 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50818 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51016 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51086 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51090 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51122 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51207 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51208 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51256 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51345 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51374 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51468 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51647 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51768 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51811 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51870 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51982 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52113 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52231 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52235 - "GET /health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-03-07 16:27:19,541 INFO benusy_api.main - Application shutdown complete
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13144]
